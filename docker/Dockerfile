@@ -6,7 +6,7 @@
 
 # Imagen base fijada por digest: el tag "17-jre" se mueve con cada parche,
 # el digest identifica un contenido exacto e inmutable. Dependabot lo actualiza.
-FROM eclipse-temurin:17-jre@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f
+FROM eclipse-temurin:17-jre@sha256:d5ba8a33c5ed157816c148ec3010926438430d197cd435324c9ef17fd86df75f
 
 ARG JAR_FILE=target/*.jar
 ARG GIT_SHA=unknown
